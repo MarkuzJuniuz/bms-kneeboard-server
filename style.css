@@ -1,7 +1,8 @@
 html {
     background-color: #fff;
-    height: 1327px;
+    height: 1669px;
     width: 1080px;
+    box-sizing: border-box;
     border: 1px solid black;
     overflow: hidden;
 }
