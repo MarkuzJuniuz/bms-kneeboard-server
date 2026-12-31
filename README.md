@@ -54,7 +54,8 @@ In OpenKneeboard, go to the settings (cogwheel in the bottom left corner), navig
 
 ## Recent Changes
 
-- **Fixed Sizing & Layout:** Locked down the window size to 1080x1327 and hid scrollbars so it fits cleanly.
+- **Real Kneeboard Proportions:** The page is now 1080x1669, the shape of a 5.5 x 8.5 inch kneeboard card (it was 1080x1327). For another size, add it to the address: `#width=1080&height=1327`.
+- **Fixed Sizing & Layout:** Locked down the window size and hid scrollbars so it fits cleanly.
 - **Style & Design Updates:** Cleaned up the visuals, centralized everything into `style.css`, and centered the loading screen.
 - **Under the Hood:** Bundled the stylesheet directly into the binary so it always loads properly, plus some minor callsign cleanup fixes.
 

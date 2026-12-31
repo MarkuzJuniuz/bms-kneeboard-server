@@ -56,10 +56,10 @@
 <script defer>
 {
     let h = window.location.hash;
-    // Defaults matching style.css (1080x1327)
+    // Defaults matching style.css (1080x1669, a real 5.5 x 8.5 inch kneeboard card)
     let settings = {
         width: 1080,
-        height: 1327,
+        height: 1669,
     };
     // Override from #width=... or #height=...
     if (h.length > 0) {
@@ -77,6 +77,14 @@
                 }
             }
         }
+    }
+
+    // The page itself takes that size too, else its edges are cut off.
+    if (typeof settings.width === 'number') {
+        document.documentElement.style.width = settings.width + 'px';
+    }
+    if (typeof settings.height === 'number') {
+        document.documentElement.style.height = settings.height + 'px';
     }
 
     if (window.OpenKneeboard?.SetPreferredPixelSize) {
